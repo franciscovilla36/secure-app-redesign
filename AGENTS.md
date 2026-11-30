@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- App settings and the password hash live in browser localStorage: the app is a single-device tool with no accounts.
+- Installability is manifest-only (public/manifest.webmanifest + icons); no service worker unless offline is requested.
